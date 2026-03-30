@@ -1,0 +1,129 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/**/
+
+body{
+    background-color: #f0ebf8;
+}
+
+h1, h2, h3, h4, h5{
+    color: #333;
+}
+
+p, label{
+    color: #444;
+}
+input, textarea{
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+input[type="text"], input[type="number"], input[type="date"], input[type="file"], textarea{
+    width: 500px;
+}
+textarea{
+    padding: 10px, 5px;
+}
+
+.header{
+    height: 160px;
+    padding: 20px;
+    background-color: #673ab7;
+}
+
+.header h3{
+    margin-top: 15px;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f0ebf8;
+
+}
+
+.form_container{
+    background-color: #fbfbfb;
+    width: 60%;
+    margin: 0 auto;
+    position: relative;
+    top: -62px;
+}
+/* Form Header */
+
+.form_header{
+    border-bottom: 1px solid #dfdfdf;
+    height: 45px;
+}
+.form_header p{
+    color: #673ab7;
+    border-bottom: 1px solid #673ab7;
+    width: 100px;
+    text-align: center;
+    margin: 0 auto;
+    text-transform: uppercase;
+    height: 45px;
+    line-height: 45px;
+
+}
+
+/* Form boddy */
+
+.form_body{
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    
+}
+
+.form_title{
+    margin-bottom: 30px;
+}
+.form_body p {
+    margin-bottom: 30px;
+}
+
+.required-field {
+    color: #d80835;
+}
+
+.box_input{
+    margin-bottom: 35px;
+}
+.block{
+    display: block;
+}
+.optional_box{
+    display: inline-block;
+    margin: 0px 30px 30px 0px;
+}
+.optional_list li{
+    list-style: none;
+}
+
+.box_input{
+    margin-bottom: 45px;
+}
+.btn-submit{
+    background-color: #673ab7;
+    color: #fff;
+    border: 1px solid transparent;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.5s;
+}
+.btn-submit:hover{
+    background-color: #fff;
+    border-color: #673ab7;
+    color: #673ab7;
+}
+::placeholder{
+    color: #ccc;
+}
